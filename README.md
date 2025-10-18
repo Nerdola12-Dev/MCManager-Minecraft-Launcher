@@ -1,0 +1,1 @@
+# MCManager-Minecraft-Launcher
