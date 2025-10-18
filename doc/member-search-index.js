@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"org.nerdola.mcmanager.util","c":"MicrosoftGetting","l":"CLIENT_ID"},{"p":"org.nerdola.mcmanager.util","c":"MicrosoftGetting","l":"getAccount(boolean)"}];updateSearchResults();
